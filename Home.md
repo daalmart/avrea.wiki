@@ -6,4 +6,4 @@ Here you can find the AVREA documentation in Spanish version!!
 
 <code style="color : blue">**Por favor use el link de abajo para descargar el manual de AVREA.**</code>
 
-[AVREAManual.pdf](https://github.com/user-attachments/files/18191421/AVREAManual.pdf)
+[AVREA_Manual.pdf](https://github.com/user-attachments/files/18202796/AVREA_Manual.pdf)
